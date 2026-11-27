@@ -1,1 +1,0 @@
-Temporary file used only to expose the About editor on this empty repository. It will be deleted immediately after the About fields are set.
